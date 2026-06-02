@@ -16,6 +16,18 @@
     "index.js",
     "jest.js"
   ],
+  "devDependencies": {
+    "jest": "^27.4.3"
+  },
+  "scripts": {
+    "test": "jest"
+  },
+  "jest": {
+    "testMatch": [
+      "**/__tests__/**/*.test.js"
+    ],
+    "testEnvironment": "node"
+  },
   "peerDependencies": {
     "eslint": "^8.0.0"
   },
